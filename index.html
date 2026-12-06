@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Jack - vite</title>
+  </head>
+
+  <body class = "bg-slate-800 text-white">
+
+    <header class = "text-2xl text-center bg-black p-6"  id = 'titulo'>
+      Black Jack
+    </header>
+
+    <div id = "divBotones" class = "flex items-center justify-center font-bold mt-4 gap-8">
+      <button id = "btnNuevo" class = "boton">Iniciar Juego</button>
+      <button id = "btnPedir" class = "boton">Pedir Carta</button>
+      <button id = "btnDetener" class = "boton">Detener</button>
+    </div>
+
+    <!-- Jugador -->
+    <div class = "mx-5">
+      <p class = "text-xl"> Jugador 1 - <span>0</span></p>
+      <div id = "jugador-cartas">
+        <!--            <img src="assets/cartas/2C.png" class = "w-30">-->
+
+      </div>
+    </div>
+
+    <!-- Computadora -->
+    <div class = "mx-5 my-5">
+      <p class = "text-xl"> computadora - <span>0</span></p>
+      <div id = "computadora-cartas">
+        <!--<img src="assets/cartas/3C.png" class = "w-30">-->
+
+      </div>
+    </div>
+  </body>
+
+  <script type="module" src="/src/main.js"></script>
+</html>

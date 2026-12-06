@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.boton {
+    @apply rounded-full bg-amber-500 px-3 py-1.5;
+}
+
+#computadora-cartas, #jugador-cartas {
+    @apply flex -space-x-[75px] min-h-[200px];
+}
